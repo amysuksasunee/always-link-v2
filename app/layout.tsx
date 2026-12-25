@@ -13,14 +13,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Always Link Solutions | IT Infrastructure & Automation",
-  description:
-    "Always Link Solutions delivers IT infrastructure, cloud, network security, industrial automation, IoT and SCADA monitoring solutions.",
-
+  title: "IT Consulting & Infrastructure Services Thailand | Always Link Solutions",
+  description: "IT consulting and support for businesses in Thailand. Server, cloud, network security, firewall, AI and industrial automation solutions.",
   openGraph: {
-    title: "Always Link Solutions | IT Infrastructure & Automation",
-    description:
-      "Always Link Solutions delivers IT infrastructure, cloud, network security, industrial automation, IoT and SCADA monitoring solutions.",
+    title: "IT Consulting & Infrastructure | Always Link Solutions",
+    description: "IT consulting, network security, cloud, server and automation solutions for businesses.",
     url: "https://www.alwayslinksolutions.com",
     siteName: "Always Link Solutions",
     type: "website",
